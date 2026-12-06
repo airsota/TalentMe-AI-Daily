@@ -46,8 +46,11 @@ LABELS = {
         "papers": "📄 Papers",
         "projects": "🚀 Projects",
         "intro": "AI news, papers, and open-source projects — curated for ML engineers.",
+        "resources": "News & Papers Hub",
         "read": "Read the formatted edition on TalentMe",
-        "practice": "Practice with 1,898 free flashcards",
+        "workbench": "Open Unified AI Prep Workbench",
+        "kernels": "105 PyTorch/NumPy ML Kernels",
+        "theory": "1,020 Theory & Math Q&As",
         "coach": "Book a 1:1 mock interview",
         "watch": "Watch → Releases to get each daily digest.",
     },
@@ -56,8 +59,11 @@ LABELS = {
         "papers": "📄 前沿论文",
         "projects": "🚀 开源项目",
         "intro": "面向 AI/ML 工程师的每日资讯、论文与开源项目精选。",
+        "resources": "资源中心",
         "read": "在 TalentMe 阅读排版版",
-        "practice": "练习 1,898 张免费闪卡",
+        "workbench": "进入 AI 一体化备考工作台",
+        "kernels": "105 道 PyTorch/NumPy 手撕算子",
+        "theory": "1,020 道原理推导深挖",
         "coach": "预约 1v1 模拟面试",
         "watch": "Watch → Releases，每天接收新一期日报。",
     },
@@ -144,8 +150,16 @@ def article_url(category: str, date: str) -> str:
     return f"{SITE}/resources/p/{category}/{date}?{UTM}&utm_content={category}-{date}"
 
 
-def flashcards_url() -> str:
-    return f"{SITE}/tools/flashcards?{UTM}"
+def workbench_url() -> str:
+    return f"{SITE}/dashboard?{UTM}"
+
+
+def kernels_url() -> str:
+    return f"{SITE}/tools/science-coding?{UTM}"
+
+
+def theory_url() -> str:
+    return f"{SITE}/tools/science-depth?{UTM}"
 
 
 def coaching_url() -> str:
@@ -176,8 +190,9 @@ def render_digest(date: str, lang: str, items: Dict[str, dict]) -> str:
         "",
         f"> {labels['intro']} · **{count_label}**",
         "",
-        f"> [🌐 Read on TalentMe]({SITE}/resources?{UTM}) · "
-        f"[🃏 {labels['practice']}]({flashcards_url()}) · "
+        f"> [🌐 {labels['resources']}]({SITE}/resources?{UTM}) · "
+        f"[⚡ {labels['workbench']}]({workbench_url()}) · "
+        f"[💻 {labels['kernels']}]({kernels_url()}) · "
         f"[🎯 {labels['coach']}]({coaching_url()})",
         "",
         "---",
@@ -204,7 +219,9 @@ def render_digest(date: str, lang: str, items: Dict[str, dict]) -> str:
 
     lines.extend(
         [
-            f"🎯 [{labels['practice']}]({flashcards_url()}) · "
+            f"⚡ [{labels['workbench']}]({workbench_url()}) · "
+            f"[{labels['kernels']}]({kernels_url()}) · "
+            f"[{labels['theory']}]({theory_url()}) · "
             f"[{labels['coach']}]({coaching_url()})",
             "",
             f"_{labels['watch']}_",
@@ -290,7 +307,7 @@ def render_readme(tree: Dict[str, Dict[str, Set[str]]]) -> str:
         "",
         '<p align="center">',
         f'  <a href="{SITE}/resources?{UTM}"><img src="https://img.shields.io/badge/Read%20on%20TalentMe%20%E2%86%92-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" alt="Read on TalentMe"></a>',
-        f'  <a href="{flashcards_url()}"><img src="https://img.shields.io/badge/Practice%201%2C898%20Flashcards-0E7C66?style=for-the-badge&logo=lightning&logoColor=white" alt="Practice flashcards"></a>',
+        f'  <a href="{workbench_url()}"><img src="https://img.shields.io/badge/AI%20Prep%20Workbench-0E7C66?style=for-the-badge&logo=lightning&logoColor=white" alt="Open AI Prep Workbench"></a>',
         f'  <a href="{coaching_url()}"><img src="https://img.shields.io/badge/Book%20a%201%3A1%20Mock%20Interview-1F2937?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a mock interview"></a>',
         "</p>",
         "",
@@ -325,7 +342,7 @@ def render_readme(tree: Dict[str, Dict[str, Set[str]]]) -> str:
             "- **🚀 Projects** — open-source launches worth cloning, with architecture notes.",
             "- **🎯 Interview angle** — every edition ends with the questions an interviewer would ask about it.",
             "",
-            "Each digest links back to the formatted edition on TalentMe, where you can practice the topic with **1,898 free flashcards**, interactive mindmaps, and a **1:1 mock interview**.",
+            "Each digest links back to the formatted edition on TalentMe, where you can jump straight into your **AI Prep Workbench**, **105 PyTorch/NumPy ML kernels**, **1,020 theory & math Q&As**, and a **1:1 mock interview**.",
             "",
             "---",
             "",
@@ -372,9 +389,11 @@ def render_readme(tree: Dict[str, Dict[str, Set[str]]]) -> str:
             "## 🔗 Links",
             "",
             f"- **Website**: [talentme.airsota.com]({SITE})",
+            f"- **AI Prep Workbench**: [Unified Dashboard & Copilot]({workbench_url()})",
+            f"- **ML Kernels (105 PyTorch/NumPy)**: [Code & test live]({kernels_url()})",
+            f"- **Theory & Math Derivations (1,020 Q&As)**: [Study deep derivations]({theory_url()})",
             f"- **Interactive vault**: [Tech Vault & mindmaps]({SITE}/resources/tech?{UTM})",
-            f"- **1,898 flashcards**: [Practice free]({flashcards_url()})",
-            f"- **Interview question bank**: [477 cards · 2,385 questions](https://github.com/airsota/TalentMe-Awesome-AI-ML-Interview-Vault)",
+            f"- **Interview question bank**: [Full Vault & 2,385+ follow-ups](https://github.com/airsota/TalentMe-Awesome-AI-ML-Interview-Vault)",
             f"- **1:1 mock interviews**: [Book a session]({coaching_url()})",
             "",
             "---",
