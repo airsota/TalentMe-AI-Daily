@@ -4,7 +4,7 @@
 
 **A bilingual daily digest of AI news, papers, and open-source projects — for ML engineers.**
 
-**50 daily editions** · English + 中文 · updated from [talentme.airsota.com](https://talentme.airsota.com)
+**51 daily editions** · English + 中文 · updated from [talentme.airsota.com](https://talentme.airsota.com)
 
 <p align="center">
   <a href="https://talentme.airsota.com/resources?utm_source=github&utm_medium=daily&utm_campaign=ai-daily"><img src="https://img.shields.io/badge/Read%20on%20TalentMe%20%E2%86%92-7C3AED?style=for-the-badge&logo=bookstack&logoColor=white" alt="Read on TalentMe"></a>
@@ -14,7 +14,7 @@
 
 <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10b981?style=flat-square" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Language-English%20%7C%20%E4%B8%AD%E6%96%87-3b82f6?style=flat-square" alt="Bilingual">
-  <img src="https://img.shields.io/badge/Editions-50-8b5cf6?style=flat-square" alt="50 editions">
+  <img src="https://img.shields.io/badge/Editions-51-8b5cf6?style=flat-square" alt="51 editions">
 
 <sub>⭐ Star the repo and <b>Watch → Releases</b> to receive each daily digest.</sub>
 
@@ -26,6 +26,7 @@
 
 | Date | News | Papers | Projects | Digest |
 |---|:--:|:--:|:--:|---|
+| 2026-12-10 | ✅ | ✅ | ✅ | [EN](digests/2026-12-10.en.md) · [中文](digests/2026-12-10.zh.md) |
 | 2026-12-09 | ✅ | ✅ | ✅ | [EN](digests/2026-12-09.en.md) · [中文](digests/2026-12-09.zh.md) |
 | 2026-12-08 | ✅ | ✅ | ✅ | [EN](digests/2026-12-08.en.md) · [中文](digests/2026-12-08.zh.md) |
 | 2026-12-07 | ✅ | ✅ | ✅ | [EN](digests/2026-12-07.en.md) · [中文](digests/2026-12-07.zh.md) |
@@ -35,7 +36,6 @@
 | 2026-12-03 | ✅ | ✅ | ✅ | [EN](digests/2026-12-03.en.md) · [中文](digests/2026-12-03.zh.md) |
 | 2026-12-02 | ✅ | ✅ | ✅ | [EN](digests/2026-12-02.en.md) · [中文](digests/2026-12-02.zh.md) |
 | 2026-12-01 | ✅ | ✅ | ✅ | [EN](digests/2026-12-01.en.md) · [中文](digests/2026-12-01.zh.md) |
-| 2026-11-30 | — | ✅ | ✅ | [EN](digests/2026-11-30.en.md) · [中文](digests/2026-11-30.zh.md) |
 
 ---
 
@@ -53,10 +53,11 @@ Each digest links back to the formatted edition on TalentMe, where you can jump 
 ## 🗄️ Full archive
 
 <details>
-<summary>All 50 editions</summary>
+<summary>All 51 editions</summary>
 
 | Date | News | Papers | Projects | Digest |
 |---|:--:|:--:|:--:|---|
+| 2026-12-10 | ✅ | ✅ | ✅ | [EN](digests/2026-12-10.en.md) · [中文](digests/2026-12-10.zh.md) |
 | 2026-12-09 | ✅ | ✅ | ✅ | [EN](digests/2026-12-09.en.md) · [中文](digests/2026-12-09.zh.md) |
 | 2026-12-08 | ✅ | ✅ | ✅ | [EN](digests/2026-12-08.en.md) · [中文](digests/2026-12-08.zh.md) |
 | 2026-12-07 | ✅ | ✅ | ✅ | [EN](digests/2026-12-07.en.md) · [中文](digests/2026-12-07.zh.md) |
